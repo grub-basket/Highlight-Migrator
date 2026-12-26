@@ -30,7 +30,7 @@ The plugin converts highlights on Obsidian 1.7.2 and later. The converted syntax
 
 ### From the community plugins directory
 
-Search for "Highlight Migrator" in **Settings → Community plugins** and install it.
+Install it from the [Highlight Migrator store page](https://community.obsidian.md/plugins/highlight-migrator), or search for "Highlight Migrator" in **Settings → Community plugins → Browse**.
 
 ### With BRAT
 
