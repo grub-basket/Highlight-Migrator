@@ -8,7 +8,7 @@ Obsidian's native highlight colours use an emoji marker right after the opening 
 
 - **Vault scan** finds every legacy `<mark>` highlight and groups them by distinct colour, with per-colour occurrence and note counts. It detects both inline hex (`<mark style="background:#RRGGBBAA">`) and Highlightr class markup (`<mark class="hltr-…">`).
 - **Full-tab review** shows a table that maps each source colour to a native colour (Red, Orange, Yellow, Green, Blue, Purple), plain Default (no colour), or Skip. Each row has a colour swatch, counts, and a live preview of the resulting syntax, with a running conversion plan.
-- **Smart suggestions**: the six stock Highlightr colours are matched exactly to their native equivalents; any other colour falls back to the nearest native colour by perceptual (CIELAB) distance. You can override every suggestion per row.
+- **Smart suggestions**: the six stock Highlightr colours and its stock `hltr-<name>` classes are matched to their native equivalents. Any other colour is left blank ("— choose —") for you to decide, and its highlights stay as they are until you do. You can override every suggestion per row.
 - **Backup before writing**: every affected note is copied — untouched — into a timestamped folder alongside a `manifest.json`, before any conversion runs. Backup folder names are collision-checked, so a backup never overwrites an earlier one.
 - **Revert**: restore every note in a migration from its backup copies, from the review tab or the "Revert last migration" command.
 - **Scan report note** (optional): a report with a human-readable tree and a machine-readable JSON block recording the colours found and the mapping used.
@@ -18,7 +18,7 @@ Obsidian's native highlight colours use an emoji marker right after the opening 
 
 1. Open the migrator from the ribbon (highlighter icon) or the command **Highlight Migrator: Open migrator**.
 2. Click **Scan vault**. Review the table of colours found.
-3. For each colour, choose a native colour, Default, or Skip. Suggestions are pre-filled.
+3. For each colour, choose a native colour, Default, or Skip. Recognised colours are pre-filled; the rest start blank and are left alone unless you pick something.
 4. Click **Back up & convert**. Affected notes are copied to the backup folder first, then converted.
 5. If you want to undo, click **Revert last migration** (or run the command).
 
